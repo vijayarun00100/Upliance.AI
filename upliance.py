@@ -7,6 +7,7 @@ from google.genai import types
 client = genai.Client(api_key=os.getenv("GENAI_API_KEY"))
 
 MODEL_NAME = "gemini-3-flash-preview"
+#this is just for testing
 
 
 SYSTEM_PROMPT = """
